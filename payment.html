@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout - Ember & Bean Roasting Co</title>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+
+    <!-- Header -->
+    <header class="header" id="header" style="justify-content: center;">
+      <a href="/" class="header-logo">EMBER & BEAN</a>
+    </header>
+
+    <div class="checkout-container section-padding">
+      <div class="checkout-grid">
+        <!-- Payment Form -->
+        <div class="payment-form">
+          <h2 class="display-medium" style="margin-bottom: 2rem;">SECURE CHECKOUT</h2>
+          
+          <div class="form-group">
+            <label>EMAIL ADDRESS</label>
+            <input type="email" placeholder="hello@example.com" class="form-input">
+          </div>
+          
+          <h3 style="margin: 2rem 0 1rem 0; font-family: var(--font-editorial);">SHIPPING ADDRESS</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>FIRST NAME</label>
+              <input type="text" placeholder="First Name" class="form-input">
+            </div>
+            <div class="form-group">
+              <label>LAST NAME</label>
+              <input type="text" placeholder="Last Name" class="form-input">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>ADDRESS</label>
+            <input type="text" placeholder="123 Coffee Street" class="form-input">
+          </div>
+
+          <h3 style="margin: 2rem 0 1rem 0; font-family: var(--font-editorial);">PAYMENT DETAILS</h3>
+          <div class="form-group">
+            <label>CARD NUMBER</label>
+            <input type="text" placeholder="0000 0000 0000 0000" class="form-input">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>EXPIRY (MM/YY)</label>
+              <input type="text" placeholder="MM/YY" class="form-input">
+            </div>
+            <div class="form-group">
+              <label>CVC</label>
+              <input type="text" placeholder="123" class="form-input">
+            </div>
+          </div>
+          
+          <button id="rzp-button1" class="btn-primary btn-solid" style="width: 100%; margin-top: 2rem; cursor: pointer;">PAY $22.00</button>
+          <p style="text-align: center; margin-top: 1rem; opacity: 0.6; font-size: 0.8rem;">Powered by Razorpay</p>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="order-summary">
+          <h3 style="font-family: var(--font-editorial); margin-bottom: 1.5rem;">ORDER SUMMARY</h3>
+          
+          <div class="summary-item">
+            <div class="summary-image">
+              <img src="/coffee_bag_1_1787750797297.jpg" alt="Coffee">
+            </div>
+            <div class="summary-details">
+              <h4>ETHIOPIA YIRGACHEFFE</h4>
+              <p>Whole Bean | 12oz</p>
+            </div>
+            <div class="summary-price">$22.00</div>
+          </div>
+          
+          <hr style="border: none; border-top: 1px solid var(--color-border); margin: 1.5rem 0;">
+          
+          <div class="summary-totals">
+            <div class="total-row">
+              <span>Subtotal</span>
+              <span>$22.00</span>
+            </div>
+            <div class="total-row">
+              <span>Shipping</span>
+              <span>FREE</span>
+            </div>
+            <div class="total-row final">
+              <span>Total</span>
+              <span>$22.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/payment.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ember & Bean Roasting Co</title>
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+      FREE SHIPPING ON ALL ORDERS OVER $50
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+      <a href="#" class="header-logo">EMBER & BEAN</a>
+      <nav class="header-nav">
+        <a href="#shop">SHOP ALL</a>
+        <a href="#story">OUR STORY</a>
+        <a href="#wholesale">WHOLESALE</a>
+        <a href="#" class="btn-primary" style="padding: 0.5rem 1rem; border-color: var(--color-accent); color: var(--color-accent);">CART (0)</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="display-large hero-title">
+          <span class="word">EXCEPTIONAL</span><br>
+          <span class="word">COFFEE</span> <span class="word">YOU</span><br>
+          <span class="word">CAN</span> <span class="word">ENJOY.</span>
+        </h1>
+        <p class="hero-description" style="max-width: 600px; margin: 0 auto; color: var(--color-espresso); opacity: 0.8;">
+          At Ember and Bean Roasting Co, we’re passionate about more than just finding great coffee. We roast for flavor, community, and the moments in between.
+        </p>
+        <div class="hero-buttons">
+          <a href="#shop" class="btn-primary btn-solid" data-cursor="SHOP">SHOP FRESH ROASTS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="shop-section section-padding" id="shop">
+      <div class="shop-header">
+        <h2 class="display-medium">FEATURED<br>ROASTS.</h2>
+        <a href="#" class="btn-primary" style="padding: 0.5rem 1rem;">VIEW ALL</a>
+      </div>
+      <div class="product-grid">
+        <div class="product-card" data-cursor="VIEW">
+          <div class="product-image-wrapper">
+            <img src="/coffee_bag_1_1787750797297.jpg" alt="Ethiopia Yirgacheffe">
+          </div>
+          <h3 class="product-title">ETHIOPIA YIRGACHEFFE</h3>
+          <p class="product-price">$22.00</p>
+          <button class="product-btn" onclick="window.location.href='/payment.html'">ADD TO CART</button>
+        </div>
+        <div class="product-card" data-cursor="VIEW">
+          <div class="product-image-wrapper">
+            <img src="/coffee_bag_2_1787750829134.jpg" alt="Midnight Blend">
+          </div>
+          <h3 class="product-title">MIDNIGHT ESPRESSO</h3>
+          <p class="product-price">$20.00</p>
+          <button class="product-btn" onclick="window.location.href='/payment.html'">ADD TO CART</button>
+        </div>
+        <div class="product-card" data-cursor="VIEW">
+          <div class="product-image-wrapper">
+            <img src="/coffee_bag_3_1787750845879.jpg" alt="Morning Light">
+          </div>
+          <h3 class="product-title">MORNING LIGHT</h3>
+          <p class="product-price">$19.00</p>
+          <button class="product-btn" onclick="window.location.href='/payment.html'">ADD TO CART</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parallax Story -->
+    <section class="story-section" id="story">
+      <div class="story-bg"></div>
+      <div class="story-overlay"></div>
+      <div class="story-content">
+        <h2 class="display-medium">BEYOND THE TASTE.</h2>
+        <p>Our love for roasting beans, savoring their unique flavors, and sharing this experience with others is what drives us. We believe that truly great coffee goes beyond taste - it's about the people behind the coffee that make it exceptional. From the farms we partner with to the cup in your hands, every step is an intentional pursuit of quality.</p>
+        <a href="#" class="btn-primary" style="margin-top: 2rem; color: var(--color-cream); border-color: var(--color-cream);">LEARN MORE</a>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="values-section section-padding">
+      <div>
+        <div class="value-icon">✧</div>
+        <h3 class="value-title">ETHICALLY SOURCED</h3>
+        <p>We partner directly with farmers to ensure fair wages and sustainable practices.</p>
+      </div>
+      <div>
+        <div class="value-icon">♨</div>
+        <h3 class="value-title">ROASTED TO ORDER</h3>
+        <p>Every bag is roasted in small batches right before it ships to your door.</p>
+      </div>
+      <div>
+        <div class="value-icon">♡</div>
+        <h3 class="value-title">COMMUNITY FIRST</h3>
+        <p>We believe coffee is best enjoyed together. Join our community of coffee lovers.</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-logo">EMBER & BEAN</h2>
+          <p style="opacity: 0.8; max-width: 300px;">Exceptional coffee you can enjoy. Roasted with passion, shared with love.</p>
+        </div>
+        <div class="footer-links">
+          <h4>SHOP</h4>
+          <a href="#">All Coffee</a>
+          <a href="#">Subscriptions</a>
+          <a href="#">Merch & Gear</a>
+          <a href="#">Gift Cards</a>
+        </div>
+        <div class="footer-links">
+          <h4>COMPANY</h4>
+          <a href="#">Our Story</a>
+          <a href="#">Wholesale</a>
+          <a href="#">Contact Us</a>
+          <a href="#">FAQs</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Ember & Bean Roasting Co. All rights reserved. Designed as a demo.
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
