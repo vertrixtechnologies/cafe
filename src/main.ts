@@ -5,10 +5,17 @@ import Lenis from 'lenis'
 
 gsap.registerPlugin(ScrollTrigger)
 
-// Initialize Smooth Scrolling (Lenis)
-const lenis = new Lenis({
-  autoRaf: true,
+// Initialize Smooth Scrolling (Lenis), synced with GSAP's ticker so
+// ScrollTrigger-based animations stay in sync with the smooth scroll position
+const lenis = new Lenis();
+
+lenis.on('scroll', ScrollTrigger.update);
+
+gsap.ticker.add((time) => {
+  lenis.raf(time * 1000);
 });
+
+gsap.ticker.lagSmoothing(0);
 
 // Custom Cursor Logic
 const cursor = document.getElementById('custom-cursor');
