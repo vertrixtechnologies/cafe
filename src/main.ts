@@ -6,7 +6,7 @@ import Lenis from 'lenis'
 gsap.registerPlugin(ScrollTrigger)
 
 // Initialize Smooth Scrolling (Lenis)
-const lenis = new Lenis({
+new Lenis({
   autoRaf: true,
 });
 
