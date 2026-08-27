@@ -50,26 +50,11 @@ if (cursor && window.matchMedia("(min-width: 769px)").matches) {
 initAnimations();
 
 function initAnimations() {
-  // Hero Animation
+  // Hero Animation (Only animate the words, the rest is handled by CSS fade-in)
   const heroTl = gsap.timeline();
   heroTl.to('.hero-title .word', { y: 0, stagger: 0.1, duration: 1, ease: 'power4.out' }, 0);
-  heroTl.to('.hero-description', { opacity: 1, duration: 1, ease: 'power2.out' }, 0.5);
-  heroTl.to('.hero-buttons', { opacity: 1, y: 0, duration: 1, ease: 'power2.out' }, 0.7);
 
-  // Product Grid Stagger
-  gsap.from('.product-card', {
-    scrollTrigger: {
-      trigger: '.shop-section',
-      start: 'top 70%',
-    },
-    y: 50,
-    opacity: 0,
-    duration: 0.8,
-    stagger: 0.15,
-    ease: 'power3.out'
-  });
-
-  // Story Parallax
+  // Story Parallax (Keep this as it's a scroll-scrub effect)
   gsap.to('.story-bg', {
     yPercent: 20,
     ease: 'none',
@@ -80,28 +65,25 @@ function initAnimations() {
       scrub: true
     }
   });
-
-  gsap.from('.story-content', {
-    scrollTrigger: {
-      trigger: '.story-section',
-      start: 'top 60%',
-    },
-    y: 50,
-    opacity: 0,
-    duration: 1,
-    ease: 'power3.out'
-  });
-
-  // Values Stagger
-  gsap.from('.values-section > div', {
-    scrollTrigger: {
-      trigger: '.values-section',
-      start: 'top 80%',
-    },
-    y: 30,
-    opacity: 0,
-    duration: 0.8,
-    stagger: 0.2,
-    ease: 'power2.out'
-  });
 }
+
+// Intersection Observer for CSS Animations
+const observerOptions = {
+  root: null,
+  rootMargin: '0px',
+  threshold: 0.1
+};
+
+const observer = new IntersectionObserver((entries, observer) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target); // Stop observing once visible
+    }
+  });
+}, observerOptions);
+
+document.querySelectorAll('.fade-in, .slide-up').forEach(element => {
+  observer.observe(element);
+});
+

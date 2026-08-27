@@ -16,120 +16,511 @@
 
     <!-- Header -->
     <header class="header" id="header">
-      <a href="#" class="header-logo">EMBER & BEAN</a>
+      <a href="index.html" class="header-logo">EMBER & BEAN</a>
       <nav class="header-nav">
-        <a href="#shop">SHOP ALL</a>
-        <a href="#story">OUR STORY</a>
+        <a href="#shop">SHOP</a>
+        <a href="#locations">LOCATIONS</a>
         <a href="#wholesale">WHOLESALE</a>
+        <a href="#story">OUR STORY</a>
+        <a href="#events">EVENTS</a>
+        <a href="#blog">BLOG</a>
+        <a href="#contact">CONTACT</a>
         <a href="#" class="btn-primary" style="padding: 0.5rem 1rem; border-color: var(--color-accent); color: var(--color-accent);">CART (0)</a>
       </nav>
     </header>
 
     <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-content">
-        <h1 class="display-large hero-title">
-          <span class="word">EXCEPTIONAL</span><br>
-          <span class="word">COFFEE</span> <span class="word">YOU</span><br>
-          <span class="word">CAN</span> <span class="word">ENJOY.</span>
+    <section class="hero" style="position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8rem 2rem 6rem; background-color: var(--color-bg);">
+      <div class="hero-content" style="position: relative; z-index: 2; max-width: 800px; margin: 0 auto;">
+        <div class="eyebrow fade-in" style="font-family: 'Courier New', Courier, monospace; font-size: 0.85rem; letter-spacing: 0.4em; color: var(--color-accent); margin-bottom: 2rem; text-transform: uppercase;">
+          SMALL-BATCH ROASTED &bull; ETHICALLY SOURCED &bull; COMMUNITY DRIVEN
+        </div>
+        <h1 class="display-large hero-title fade-in delay-1" style="margin-bottom: 2rem; line-height: 1.1;">
+          Coffee With<br>Character.
         </h1>
-        <p class="hero-description" style="max-width: 600px; margin: 0 auto; color: var(--color-espresso); opacity: 0.8;">
-          At Ember and Bean Roasting Co, we’re passionate about more than just finding great coffee. We roast for flavor, community, and the moments in between.
+        <p class="hero-description fade-in delay-2" style="font-size: 1.25rem; max-width: 600px; margin: 0 auto 3rem; color: var(--color-text); opacity: 0.8; line-height: 1.6;">
+          Carefully sourced beans. Thoughtfully roasted. Crafted for people who believe great coffee is more than what's in the cup.
         </p>
-        <div class="hero-buttons">
-          <a href="#shop" class="btn-primary btn-solid" data-cursor="SHOP">SHOP FRESH ROASTS</a>
+        <div class="hero-buttons fade-in delay-3" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="#shop" class="btn-primary btn-solid" style="padding: 1rem 2.5rem;">SHOP COFFEE</a>
+          <a href="locations.html" class="btn-primary" style="padding: 1rem 2.5rem; background: transparent; color: var(--color-text); border-color: var(--color-text);">VISIT OUR CAFÉS</a>
+        </div>
+        <div class="fade-in delay-4" style="margin-top: 3rem; font-family: var(--font-editorial); font-size: 1.1rem; font-style: italic; opacity: 0.7;">
+          Roasted with purpose. Shared with passion.
         </div>
       </div>
     </section>
 
-    <!-- Product Grid -->
+    <!-- Brand Introduction -->
+    <section class="brand-intro section-padding" style="background-color: var(--color-surface); text-align: center;">
+      <div class="fade-in" style="max-width: 700px; margin: 0 auto;">
+        <h2 class="display-medium" style="margin-bottom: 2rem;">It's Not Just Coffee.</h2>
+        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 1.5rem;">
+          At Ember & Bean, coffee is about much more than flavor.
+        </p>
+        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 1.5rem;">
+          It's about the farmer who grows it, the people who roast it, the barista who prepares it, and the community that gathers around it.
+        </p>
+        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 1.5rem;">
+          We carefully select coffees from producers who share our commitment to quality, community, and sustainability. Then we roast each coffee with intention, bringing out the unique character and flavor of every bean.
+        </p>
+        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 3rem;">
+          From our roastery to your favorite mug, every cup tells a story.
+        </p>
+        <a href="story.html" style="font-family: 'Courier New', Courier, monospace; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-accent); text-decoration: none; font-weight: bold;">DISCOVER OUR STORY &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Why Ember & Bean -->
+    <section class="why-section section-padding">
+      <div style="text-align: center; margin-bottom: 4rem;" class="fade-in">
+        <h2 class="display-medium">What Makes Our Coffee Different?</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 4rem; max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
+        
+        <!-- Card 1 -->
+        <div class="fade-in delay-1" style="text-align: left;">
+          <div class="value-icon" style="color: var(--color-accent); margin-bottom: 1.5rem; height: 24px; display: flex; align-items: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 0 1 16 0"></path><path d="M12 15V9"></path><circle cx="12" cy="7" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </div>
+          <h3 class="value-title" style="margin-bottom: 1.5rem; font-size: 1.1rem; letter-spacing: 0.05em; font-family: var(--font-editorial); font-weight: 700;">COFFEE WITH A STORY</h3>
+          <p style="opacity: 0.8; line-height: 2; font-size: 0.85rem; font-family: var(--font-body);">We care about where our coffee comes from and the people behind every harvest. We work to source exceptional coffees while supporting responsible and sustainable practices.</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="fade-in delay-2" style="text-align: left;">
+          <div class="value-icon" style="color: var(--color-accent); margin-bottom: 1.5rem; height: 24px; display: flex; align-items: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 0 1 16 0"></path><path d="M12 15V9"></path><circle cx="12" cy="7" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </div>
+          <h3 class="value-title" style="margin-bottom: 1.5rem; font-size: 1.1rem; letter-spacing: 0.05em; font-family: var(--font-editorial); font-weight: 700;">ROASTED WITH INTENTION</h3>
+          <p style="opacity: 0.8; line-height: 2; font-size: 0.85rem; font-family: var(--font-body);">Every coffee deserves the right roast. Our small-batch approach allows us to carefully develop each coffee and highlight the flavors that make it unique.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="fade-in delay-3" style="text-align: left;">
+          <div class="value-icon" style="color: var(--color-accent); margin-bottom: 1.5rem; height: 24px; display: flex; align-items: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 0 1 16 0"></path><path d="M12 15V9"></path><circle cx="12" cy="7" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </div>
+          <h3 class="value-title" style="margin-bottom: 1.5rem; font-size: 1.1rem; letter-spacing: 0.05em; font-family: var(--font-editorial); font-weight: 700;">COFFEE BRINGS PEOPLE TOGETHER</h3>
+          <p style="opacity: 0.8; line-height: 2; font-size: 0.85rem; font-family: var(--font-body);">From farmers and roasters to baristas and customers, coffee connects people. We're proud to build a community around that connection.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="fade-in delay-4" style="text-align: left;">
+          <div class="value-icon" style="color: var(--color-accent); margin-bottom: 1.5rem; height: 24px; display: flex; align-items: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 0 1 16 0"></path><path d="M12 15V9"></path><circle cx="12" cy="7" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </div>
+          <h3 class="value-title" style="margin-bottom: 1.5rem; font-size: 1.1rem; letter-spacing: 0.05em; font-family: var(--font-editorial); font-weight: 700;">ART + SCIENCE</h3>
+          <p style="opacity: 0.8; line-height: 2; font-size: 0.85rem; font-family: var(--font-body);">Great coffee takes both creativity and precision. We combine roasting craft, brewing knowledge, and modern equipment to get the most from every bean.</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Shop Categories -->
+    <section class="categories-section section-padding" id="categories" style="background-color: var(--color-surface); text-align: center;">
+      <div class="fade-in">
+        <h2 class="display-medium" style="margin-bottom: 1rem;">Find Your Coffee.</h2>
+        <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 3rem;">Not sure what you're in the mood for?<br>Explore our coffees by flavor profile and discover your next favorite roast.</p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto 3rem; text-align: left;">
+          <div style="padding: 2rem; border: 1px solid var(--color-border);">
+            <h3 style="font-family: var(--font-editorial); font-size: 1.5rem; margin-bottom: 1rem; color: var(--color-accent);">Chocolatey & Nutty</h3>
+            <p style="opacity: 0.8; line-height: 1.5;">Rich, comforting and smooth with notes of chocolate, nuts and sweetness.</p>
+          </div>
+          <div style="padding: 2rem; border: 1px solid var(--color-border);">
+            <h3 style="font-family: var(--font-editorial); font-size: 1.5rem; margin-bottom: 1rem; color: var(--color-accent);">Balanced</h3>
+            <p style="opacity: 0.8; line-height: 1.5;">Well-rounded coffees with harmony between sweetness, acidity and body.</p>
+          </div>
+          <div style="padding: 2rem; border: 1px solid var(--color-border);">
+            <h3 style="font-family: var(--font-editorial); font-size: 1.5rem; margin-bottom: 1rem; color: var(--color-accent);">Bold & Unique</h3>
+            <p style="opacity: 0.8; line-height: 1.5;">For adventurous coffee drinkers looking for something unexpected.</p>
+          </div>
+          <div style="padding: 2rem; border: 1px solid var(--color-border);">
+            <h3 style="font-family: var(--font-editorial); font-size: 1.5rem; margin-bottom: 1rem; color: var(--color-accent);">Decaf</h3>
+            <p style="opacity: 0.8; line-height: 1.5;">All the flavor without the caffeine.</p>
+          </div>
+        </div>
+        <a href="#shop" class="btn-primary" style="padding: 1rem 2.5rem; border-color: var(--color-accent); color: var(--color-accent);">EXPLORE ALL COFFEE</a>
+      </div>
+    </section>
+
+    <!-- Featured Coffees -->
     <section class="shop-section section-padding" id="shop">
-      <div class="shop-header">
-        <h2 class="display-medium">FEATURED<br>ROASTS.</h2>
-        <a href="#" class="btn-primary" style="padding: 0.5rem 1rem;">VIEW ALL</a>
+      <div class="shop-header fade-in" style="margin-bottom: 4rem;">
+        <h2 class="display-medium">Meet Your Next Favorite.</h2>
       </div>
-      <div class="product-grid">
-        <div class="product-card" data-cursor="VIEW">
-          <div class="product-image-wrapper">
-            <img src="/coffee_bag_1_1787750797297.jpg" alt="Ethiopia Yirgacheffe">
+      <div class="product-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+        
+        <!-- Co-Pilot -->
+        <div class="product-card slide-up delay-1" data-cursor="VIEW" style="text-align: left; padding: 1.5rem; border: 1px solid var(--color-border);">
+          <div class="product-image-wrapper" style="margin-bottom: 1.5rem; background: #f0f0f0; aspect-ratio: 3/4;">
+            <img src="/coffee_bag_1_1787750797297.jpg" alt="Co-Pilot" style="width: 100%; height: 100%; object-fit: cover;">
           </div>
-          <h3 class="product-title">ETHIOPIA YIRGACHEFFE</h3>
-          <p class="product-price">$22.00</p>
-          <button class="product-btn" onclick="window.location.href='/payment.html'">ADD TO CART</button>
+          <h3 class="product-title" style="font-size: 1.25rem;">Co-Pilot</h3>
+          <p style="font-style: italic; opacity: 0.7; margin-bottom: 0.5rem; font-family: var(--font-editorial);">Your dependable everyday coffee.</p>
+          <p style="opacity: 0.8; font-size: 0.9rem; line-height: 1.4; margin-bottom: 1rem;">Honduras blend with tasting notes of:<br>Berry &bull; Caramel &bull; Sweet Cream</p>
+          <p class="product-price" style="margin-bottom: 1.5rem;">Starting at $18.</p>
+          <button class="product-btn" style="width: 100%;" onclick="window.location.href='/payment.html'">SHOP CO-PILOT &rarr;</button>
         </div>
-        <div class="product-card" data-cursor="VIEW">
-          <div class="product-image-wrapper">
-            <img src="/coffee_bag_2_1787750829134.jpg" alt="Midnight Blend">
+        
+        <!-- Common Bond Espresso -->
+        <div class="product-card slide-up delay-2" data-cursor="VIEW" style="text-align: left; padding: 1.5rem; border: 1px solid var(--color-border);">
+          <div class="product-image-wrapper" style="margin-bottom: 1.5rem; background: #f0f0f0; aspect-ratio: 3/4;">
+            <img src="/coffee_bag_2_1787750829134.jpg" alt="Common Bond Espresso" style="width: 100%; height: 100%; object-fit: cover;">
           </div>
-          <h3 class="product-title">MIDNIGHT ESPRESSO</h3>
-          <p class="product-price">$20.00</p>
-          <button class="product-btn" onclick="window.location.href='/payment.html'">ADD TO CART</button>
+          <h3 class="product-title" style="font-size: 1.25rem;">Common Bond Espresso</h3>
+          <p style="font-style: italic; opacity: 0.7; margin-bottom: 0.5rem; font-family: var(--font-editorial);">Our signature espresso blend.</p>
+          <p style="opacity: 0.8; font-size: 0.9rem; line-height: 1.4; margin-bottom: 1rem;">A direct-trade coffee with:<br>Chocolate &bull; Black Cherry &bull; Hazelnut</p>
+          <p class="product-price" style="margin-bottom: 1.5rem;">Starting at $18.</p>
+          <button class="product-btn" style="width: 100%;" onclick="window.location.href='/payment.html'">SHOP COMMON BOND &rarr;</button>
         </div>
-        <div class="product-card" data-cursor="VIEW">
-          <div class="product-image-wrapper">
-            <img src="/coffee_bag_3_1787750845879.jpg" alt="Morning Light">
+        
+        <!-- Ethiopia -->
+        <div class="product-card slide-up delay-3" data-cursor="VIEW" style="text-align: left; padding: 1.5rem; border: 1px solid var(--color-border);">
+          <div class="product-image-wrapper" style="margin-bottom: 1.5rem; background: #f0f0f0; aspect-ratio: 3/4;">
+            <img src="/coffee_bag_3_1787750845879.jpg" alt="Ethiopia" style="width: 100%; height: 100%; object-fit: cover;">
           </div>
-          <h3 class="product-title">MORNING LIGHT</h3>
-          <p class="product-price">$19.00</p>
-          <button class="product-btn" onclick="window.location.href='/payment.html'">ADD TO CART</button>
+          <h3 class="product-title" style="font-size: 1.25rem;">Ethiopia</h3>
+          <p style="font-style: italic; opacity: 0.7; margin-bottom: 0.5rem; font-family: var(--font-editorial);">Bright. Complex. Full of character.</p>
+          <p style="opacity: 0.8; font-size: 0.9rem; line-height: 1.4; margin-bottom: 1rem;">Discover a coffee designed to showcase the distinctive flavors of its origin.</p>
+          <p class="product-price" style="margin-bottom: 1.5rem;">Starting at $22.</p>
+          <button class="product-btn" style="width: 100%;" onclick="window.location.href='/payment.html'">SHOP ETHIOPIA &rarr;</button>
+        </div>
+
+        <!-- Roaster's Choice -->
+        <div class="product-card slide-up delay-4" data-cursor="VIEW" style="text-align: left; padding: 1.5rem; border: 1px solid var(--color-border);">
+          <div class="product-image-wrapper" style="margin-bottom: 1.5rem; background: #f0f0f0; aspect-ratio: 3/4; display: flex; align-items: center; justify-content: center;">
+            <div style="font-family: var(--font-editorial); font-size: 4rem; color: var(--color-accent); opacity: 0.2;">?</div>
+          </div>
+          <h3 class="product-title" style="font-size: 1.25rem;">Roaster's Choice</h3>
+          <p style="font-style: italic; opacity: 0.7; margin-bottom: 0.5rem; font-family: var(--font-editorial);">Let the roaster surprise you.</p>
+          <p style="opacity: 0.8; font-size: 0.9rem; line-height: 1.4; margin-bottom: 1rem;">A rotating selection for coffee drinkers who love discovering something new.</p>
+          <p class="product-price" style="margin-bottom: 1.5rem;">Starting at $20.</p>
+          <button class="product-btn" style="width: 100%;" onclick="window.location.href='/payment.html'">SHOP ROASTER'S CHOICE &rarr;</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Subscription Section -->
+    <section class="subscription-section section-padding" style="background-color: var(--color-surface); display: flex; align-items: center; justify-content: center;">
+      <div class="fade-in" style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.85rem; letter-spacing: 0.1em; color: var(--color-accent); margin-bottom: 2rem; text-transform: uppercase;">
+          Never Run Out of Great Coffee.
+        </div>
+        <h2 class="display-medium" style="margin-bottom: 2rem;">Your Favorite Coffee. Delivered.</h2>
+        <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 3rem; line-height: 1.6;">
+          Your morning coffee shouldn't depend on whether you remembered to reorder.<br>Subscribe to your favorite Ember & Bean coffee and have fresh beans delivered on your schedule.
+        </p>
+        
+        <ul style="list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; margin-bottom: 3rem; opacity: 0.8;">
+          <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-accent);">✓</span> Fresh coffee delivered regularly</li>
+          <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-accent);">✓</span> Choose your favorite roast</li>
+          <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-accent);">✓</span> Convenient recurring delivery</li>
+          <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-accent);">✓</span> Never run out of your morning brew</li>
+        </ul>
+
+        <a href="#" class="btn-primary btn-solid" style="padding: 1rem 2.5rem;">START YOUR SUBSCRIPTION</a>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="story" class="story-page section-padding" style="background-color: var(--color-surface); padding-top: 10rem;">
+      <div class="fade-in" style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <h1 class="display-large" style="margin-bottom: 2rem;">From Peru to the St. Croix River.</h1>
+        <div style="text-align: left; font-size: 1.15rem; line-height: 1.8; opacity: 0.8;">
+          <p style="margin-bottom: 1.5rem;">It started on a small farm in Peru. Over twenty years ago, Ember & Bean's founder worked alongside coffee farmers in the Andes, experiencing firsthand the incredible amount of labor, care, and dedication that goes into every single harvest.</p>
+          <p style="margin-bottom: 1.5rem;">That experience changed everything. It created a deep respect for the people who grow our coffee and an understanding that truly great coffee requires partnerships built on trust and fair practices.</p>
+          <p style="margin-bottom: 1.5rem;">Today, we bring that same respect to our roastery in Hudson, Wisconsin. We source coffees with intention, paying attention to the story behind the beans. We roast in small batches, carefully profiling each coffee to highlight its unique characteristics.</p>
+          <p style="margin-bottom: 3rem;">Whether we are serving you at our café in Oakdale or shipping a bag of freshly roasted beans to your door, our goal remains the same: to share exceptional coffee that honors the people who made it possible.</p>
         </div>
       </div>
     </section>
 
-    <!-- Parallax Story -->
-    <section class="story-section" id="story">
-      <div class="story-bg"></div>
-      <div class="story-overlay"></div>
-      <div class="story-content">
-        <h2 class="display-medium">BEYOND THE TASTE.</h2>
-        <p>Our love for roasting beans, savoring their unique flavors, and sharing this experience with others is what drives us. We believe that truly great coffee goes beyond taste - it's about the people behind the coffee that make it exceptional. From the farms we partner with to the cup in your hands, every step is an intentional pursuit of quality.</p>
-        <a href="#" class="btn-primary" style="margin-top: 2rem; color: var(--color-cream); border-color: var(--color-cream);">LEARN MORE</a>
+
+    <!-- Locations -->
+    <section id="locations" class="locations-page section-padding" style="padding-top: 10rem;">
+      <div class="fade-in" style="max-width: 1000px; margin: 0 auto; text-align: center;">
+        <h1 class="display-large" style="margin-bottom: 4rem;">Visit Us.</h1>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; text-align: left;">
+          <!-- Hudson -->
+          <div style="border: 1px solid var(--color-border); padding: 3rem;">
+            <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.85rem; letter-spacing: 0.1em; color: var(--color-accent); margin-bottom: 1rem; text-transform: uppercase;">
+              Our Roastery & Coffee Lab
+            </div>
+            <h2 style="font-family: var(--font-editorial); font-size: 2.5rem; margin-bottom: 2rem;">Hudson, WI</h2>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 1rem;"><strong>Address:</strong><br>123 Main St, Hudson, WI</p>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2rem;"><strong>Hours:</strong><br>Mon-Fri: 7am - 5pm<br>Sat-Sun: 8am - 4pm</p>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2rem; line-height: 1.6;">Located near the beautiful St. Croix River, our Hudson Roastery is where the magic happens. Stop by to pick up fresh beans, chat with our roasters, or grab a coffee to go.</p>
+            <a href="#" class="btn-primary" style="padding: 1rem 2rem;">GET DIRECTIONS</a>
+          </div>
+
+          <!-- Oakdale -->
+          <div style="border: 1px solid var(--color-border); padding: 3rem; background-color: var(--color-surface);">
+            <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.85rem; letter-spacing: 0.1em; color: var(--color-accent); margin-bottom: 1rem; text-transform: uppercase;">
+              Our Café
+            </div>
+            <h2 style="font-family: var(--font-editorial); font-size: 2.5rem; margin-bottom: 2rem;">Oakdale, MN</h2>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 1rem;"><strong>Address:</strong><br>456 Oak St, Oakdale, MN</p>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2rem;"><strong>Hours:</strong><br>Mon-Fri: 6am - 6pm<br>Sat-Sun: 7am - 5pm</p>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2rem; line-height: 1.6;">Our Oakdale café is designed for community. Come enjoy a meticulously crafted espresso, meet a friend, or settle in to work for a while.</p>
+            <a href="#" class="btn-primary" style="padding: 1rem 2rem;">GET DIRECTIONS</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Values -->
-    <section class="values-section section-padding">
-      <div>
-        <div class="value-icon">✧</div>
-        <h3 class="value-title">ETHICALLY SOURCED</h3>
-        <p>We partner directly with farmers to ensure fair wages and sustainable practices.</p>
-      </div>
-      <div>
-        <div class="value-icon">♨</div>
-        <h3 class="value-title">ROASTED TO ORDER</h3>
-        <p>Every bag is roasted in small batches right before it ships to your door.</p>
-      </div>
-      <div>
-        <div class="value-icon">♡</div>
-        <h3 class="value-title">COMMUNITY FIRST</h3>
-        <p>We believe coffee is best enjoyed together. Join our community of coffee lovers.</p>
+
+    
+    <!-- Wholesale -->
+    <section class="wholesale-section section-padding" id="wholesale" style="background-color: var(--color-surface);">
+      <div class="fade-in" style="max-width: 800px; margin: 0 auto; text-align: left;">
+        <h2 class="display-medium" style="text-align: center; margin-bottom: 1rem;">WHOLESALE.</h2>
+        <h3 style="text-align: center; margin-bottom: 2rem; font-family: var(--font-editorial); opacity: 0.9; font-size: 1.5rem;">Relationship driven coffee - with our farmers, with our customers, and with you!</h3>
+        
+        <p style="margin-bottom: 2rem; color: var(--color-text); opacity: 0.8; line-height: 1.8;">
+          Coffee starts and ends with people, and people are always our primary focus. After carefully selecting green coffee, we intentionally pair art and science by using great tools that enable us to offer a truly special product. We roast with our Giesen w15 roaster– it is the perfect blend of old-world coffee craft, paired with technology that enables us to consistently get the most out of every bean. The end result is values based coffee that tastes better because our coffee isn't just a commodity, it's the result of passionate people doing work they love in a sustainable and mutually beneficial way. So whether you are looking to purchase great coffee, curated equipment, or want help setting up your new café, we would love to talk to you and invite you to join our community of purpose driven coffee people.
+        </p>
+
+        <h3 style="margin: 2rem 0 1rem; font-family: var(--font-editorial); font-size: 1.5rem;">Community</h3>
+        <p style="margin-bottom: 2rem; color: var(--color-text); opacity: 0.8; line-height: 1.8;">
+          We believe what makes specialty coffee special starts with a dedicated farmer and culminates with the vast community that all comes together to make it happen. We warmly invite you to join our coffee community of passionate farmers, importers, and the many other hands that make coffee possible. We all work together to build a stronger, comprehensive community that is sustainable and beneficial for every member.
+        </p>
+
+        <h3 style="margin: 2rem 0 1rem; font-family: var(--font-editorial); font-size: 1.5rem;">Sustainability</h3>
+        <p style="margin-bottom: 2rem; color: var(--color-text); opacity: 0.8; line-height: 1.8;">
+          Sustainability is important to us, and we work with farmers who share the same values. If we don’t care for our environment, we won’t have any coffee left to enjoy. We make sustainable choices with our coffee, in our shop, and with our wholesale partners. Together we can show appreciation for our beautiful home – the earth – and work to care for it.
+        </p>
+
+        <h3 style="margin: 2rem 0 1rem; font-family: var(--font-editorial); font-size: 1.5rem;">Support (Café Setup & Training)</h3>
+        <p style="margin-bottom: 2rem; color: var(--color-text); opacity: 0.8; line-height: 1.8;">
+          We are invested in your success. We invite you to visit us. We designed our space to showcase transparency – for both our customers and our partners. We love sharing our process with others and will make sure you are confident in the preparation and brewing of your coffee. Looking for training? Join us in our training lab for hands on experience, learn about coffee science, and design your specialized menu. We are here to help you.
+        </p>
+
+        <h3 style="margin: 2rem 0 1rem; font-family: var(--font-editorial); font-size: 1.5rem;">Brands We Offer (Equipment)</h3>
+        <p style="margin-bottom: 2rem; color: var(--color-text); opacity: 0.8; line-height: 1.8; font-weight: bold;">
+          Kees van der Westen - Slayer – Fetco – Malkonig – Pour Steady - HeyCafe – Hario – Acai – Kelita – Fellow – Timemore
+        </p>
+
+        <h3 style="margin: 2rem 0 1rem; font-family: var(--font-editorial); font-size: 1.5rem;">Private Label Roasting</h3>
+        <p style="margin-bottom: 2rem; color: var(--color-text); opacity: 0.8; line-height: 1.8;">
+          We love special coffee projects! Want a private label for you café or restaurant, a special roast for a family reunion, curated coffee for your ABNB brand, or something special for your office, we would love to talk to you and help find the right coffee and profile to match to your personal brand.
+        </p>
+
+        <div class="contact-form-container" style="margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--color-border);">
+          <h2 style="font-family: 'Courier New', Courier, monospace; font-size: 2.5rem; margin-bottom: 2rem; font-weight: normal; color: var(--color-text);">Start the Conversation</h2>
+          <form style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <input type="text" placeholder="Name" class="form-input" style="flex: 1; min-width: 250px; padding: 1rem; border: 1px solid var(--color-border); background: transparent; font-family: inherit;">
+              <input type="email" placeholder="Email *" class="form-input" style="flex: 1; min-width: 250px; padding: 1rem; border: 1px solid var(--color-border); background: transparent; font-family: inherit;" required>
+            </div>
+            <input type="tel" placeholder="Phone number" class="form-input" style="width: 100%; padding: 1rem; border: 1px solid var(--color-border); background: transparent; font-family: inherit;">
+            <textarea placeholder="Tell us about your business..." class="form-input" style="width: 100%; padding: 1rem; border: 1px solid var(--color-border); background: transparent; min-height: 150px; resize: vertical; font-family: inherit;"></textarea>
+            <div style="margin-top: 1rem;">
+              <button type="submit" class="btn-primary btn-solid" style="padding: 1rem 3rem;">SEND MESSAGE</button>
+            </div>
+          </form>
+        </div>
       </div>
     </section>
+<!-- Community & Learn -->
+    <section id="events" class="community-page section-padding" style="padding-top: 10rem;">
+      <div class="fade-in" style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <h1 class="display-large" style="margin-bottom: 2rem;">Community & Learn</h1>
+        <p style="font-size: 1.15rem; line-height: 1.8; opacity: 0.8; margin-bottom: 4rem;">
+          Coffee is an endless journey of discovery. We're here to help you explore.
+        </p>
+
+        <!-- Events -->
+        <div style="text-align: left; margin-bottom: 4rem; padding: 3rem; background-color: var(--color-surface); border: 1px solid var(--color-border);">
+          <h2 style="font-family: var(--font-editorial); font-size: 2.5rem; margin-bottom: 1.5rem; color: var(--color-accent);">Events</h2>
+          <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 1.5rem;">
+            Join us for public cuppings, brewing workshops, and community gatherings.
+          </p>
+          <a href="#" class="btn-primary" style="padding: 1rem 2rem;">VIEW UPCOMING EVENTS</a>
+        </div>
+
+        <!-- Coffee Education -->
+        <div style="text-align: left; margin-bottom: 4rem; padding: 3rem; background-color: var(--color-surface); border: 1px solid var(--color-border);">
+          <h2 style="font-family: var(--font-editorial); font-size: 2.5rem; margin-bottom: 1.5rem; color: var(--color-accent);">Coffee Education</h2>
+          <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 1.5rem;">
+            Want to brew better coffee at home? Check out our brewing guides and tips.
+          </p>
+          <a href="#" class="btn-primary" style="padding: 1rem 2rem;">READ BREW GUIDES</a>
+        </div>
+
+        <!-- Blog -->
+        <div id="blog" style="text-align: left; margin-bottom: 4rem; padding: 3rem; background-color: var(--color-surface); border: 1px solid var(--color-border);">
+          <h2 style="font-family: var(--font-editorial); font-size: 2.5rem; margin-bottom: 1.5rem; color: var(--color-accent);">The Journal</h2>
+          <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 1.5rem;">
+            Read stories from origin, roastery updates, and thoughts on coffee culture.
+          </p>
+          <a href="#" class="btn-primary" style="padding: 1rem 2rem;">READ THE BLOG</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Community Section -->
+    <section class="community-section section-padding" style="text-align: center;">
+      <div class="fade-in" style="max-width: 700px; margin: 0 auto;">
+        <h2 class="display-medium" style="margin-bottom: 2rem;">Coffee Tastes Better Together.</h2>
+        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 1.5rem;">
+          We're grateful for the farmers, producers, importers, baristas, customers and neighbors who make our coffee community possible.
+        </p>
+        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 1.5rem;">
+          Every cup represents a chain of people working together.
+        </p>
+        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.8; margin-bottom: 3rem;">
+          And we'd love for you to be part of it.
+        </p>
+        <a href="community.html" class="btn-primary" style="padding: 1rem 2.5rem; background: transparent; color: var(--color-text); border-color: var(--color-text);">JOIN OUR COMMUNITY</a>
+      </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="instagram-section section-padding" style="background-color: var(--color-surface); text-align: center;">
+      <div class="fade-in" style="max-width: 800px; margin: 0 auto;">
+        <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.85rem; letter-spacing: 0.1em; color: var(--color-accent); margin-bottom: 2rem; text-transform: uppercase;">
+          Follow Along.
+        </div>
+        <h2 class="display-medium" style="margin-bottom: 3rem;">Coffee. People. Community.</h2>
+        
+        <p style="opacity: 0.8; margin-bottom: 2rem;">Follow Ember & Bean for:</p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; font-family: var(--font-editorial); font-size: 1.2rem; color: var(--color-accent); margin-bottom: 3rem;">
+          <span>☕ New coffees</span>
+          <span>🔥 Roasting</span>
+          <span>🥐 Café moments</span>
+          <span>🌱 Coffee origins</span>
+          <span>🎉 Events</span>
+          <span>❤️ Community</span>
+        </div>
+
+        <a href="#" class="btn-primary" style="padding: 1rem 2.5rem; border-color: var(--color-accent); color: var(--color-accent);">FOLLOW US ON INSTAGRAM</a>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section section-padding" style="text-align: center; border-bottom: 1px solid var(--color-border);">
+      <div class="fade-in" style="max-width: 600px; margin: 0 auto;">
+        <h2 class="display-medium" style="margin-bottom: 2rem;">Your Next Great Cup Starts Here.</h2>
+        <p style="font-size: 1.1rem; line-height: 1.6; opacity: 0.8; margin-bottom: 3rem;">
+          Whether you're discovering specialty coffee for the first time or searching for your next favorite roast, there's always something new waiting at Ember & Bean.
+        </p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="#shop" class="btn-primary btn-solid" style="padding: 1rem 2.5rem;">SHOP COFFEE</a>
+          <a href="locations.html" class="btn-primary" style="padding: 1rem 2.5rem; background: transparent; color: var(--color-text); border-color: var(--color-text);">VISIT US</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Banner Carousel -->
+    <section class="image-banner" style="width: 100%; height: 400px; overflow-x: auto; scroll-snap-type: x mandatory; display: flex; border-top: 1px solid var(--color-border); scrollbar-width: none;">
+      <style>
+        .image-banner::-webkit-scrollbar { display: none; }
+      </style>
+      <img src="/hero_bg_1787746492712.jpg" style="min-width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start;" alt="Mountain Landscape">
+      <img src="/coffee_beans_1787747764773.jpg" style="min-width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start;" alt="Coffee Cherries">
+    </section>
+    <div style="text-align: center; padding: 1rem; font-size: 0.8rem; color: var(--color-text); opacity: 0.6; font-family: 'Courier New', Courier, monospace;">
+      &lt; &nbsp; 1/2 &nbsp; &gt;
+    </div>
 
     <!-- Footer -->
-    <footer class="footer">
-      <div class="footer-grid">
+    <footer id="contact" style="padding: 4rem 2rem 2rem; background-color: var(--color-bg); font-family: 'Courier New', Courier, monospace; color: var(--color-text);">
+      <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem;">
+        
+        <!-- Shop -->
         <div>
-          <h2 class="footer-logo">EMBER & BEAN</h2>
-          <p style="opacity: 0.8; max-width: 300px;">Exceptional coffee you can enjoy. Roasted with passion, shared with love.</p>
+          <h3 style="font-size: 1.2rem; font-weight: normal; margin-bottom: 1.5rem;">Shop</h3>
+          <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1rem; opacity: 0.8; font-size: 0.9rem;">
+            <li><a href="#shop" style="text-decoration: none; color: inherit;">Coffee</a></li>
+            <li><a href="#" style="text-decoration: none; color: inherit;">Merchandise</a></li>
+            <li><a href="#" style="text-decoration: none; color: inherit;">Subscriptions</a></li>
+            <li><a href="#shop" style="text-decoration: none; color: inherit;">Shop All</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <h4>SHOP</h4>
-          <a href="#">All Coffee</a>
-          <a href="#">Subscriptions</a>
-          <a href="#">Merch & Gear</a>
-          <a href="#">Gift Cards</a>
+
+        <!-- Visit -->
+        <div>
+          <h3 style="font-size: 1.2rem; font-weight: normal; margin-bottom: 1.5rem;">Visit</h3>
+          <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1rem; opacity: 0.8; font-size: 0.9rem;">
+            <li><a href="locations.html" style="text-decoration: none; color: inherit;">Hudson Roastery & Coffee Lab</a></li>
+            <li><a href="locations.html" style="text-decoration: none; color: inherit;">Oakdale</a></li>
+            <li><a href="locations.html" style="text-decoration: none; color: inherit;">Locations</a></li>
+            <li><a href="#" style="text-decoration: none; color: inherit;">Menu</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <h4>COMPANY</h4>
-          <a href="#">Our Story</a>
-          <a href="#">Wholesale</a>
-          <a href="#">Contact Us</a>
-          <a href="#">FAQs</a>
+
+        <!-- Work With Us -->
+        <div>
+          <h3 style="font-size: 1.2rem; font-weight: normal; margin-bottom: 1.5rem;">Work With Us</h3>
+          <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1rem; opacity: 0.8; font-size: 0.9rem;">
+            <li><a href="wholesale.html" style="text-decoration: none; color: inherit;">Wholesale</a></li>
+            <li><a href="wholesale.html" style="text-decoration: none; color: inherit;">Private Label</a></li>
+            <li><a href="wholesale.html" style="text-decoration: none; color: inherit;">Café Setup</a></li>
+            <li><a href="wholesale.html" style="text-decoration: none; color: inherit;">Training</a></li>
+            <li><a href="wholesale.html" style="text-decoration: none; color: inherit;">Equipment</a></li>
+          </ul>
         </div>
+
+        <!-- Explore -->
+        <div>
+          <h3 style="font-size: 1.2rem; font-weight: normal; margin-bottom: 1.5rem;">Explore</h3>
+          <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1rem; opacity: 0.8; font-size: 0.9rem;">
+            <li><a href="story.html" style="text-decoration: none; color: inherit;">Our Story</a></li>
+            <li><a href="community.html" style="text-decoration: none; color: inherit;">Events</a></li>
+            <li><a href="community.html" style="text-decoration: none; color: inherit;">Blog</a></li>
+            <li><a href="community.html" style="text-decoration: none; color: inherit;">Coffee Education</a></li>
+            <li><a href="#" style="text-decoration: none; color: inherit;">Contact</a></li>
+          </ul>
+        </div>
+
       </div>
-      <div class="footer-bottom">
-        &copy; 2026 Ember & Bean Roasting Co. All rights reserved. Designed as a demo.
+
+      <div style="max-width: 1200px; margin: 4rem auto 0; padding-top: 4rem; border-top: 1px solid var(--color-border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4rem;">
+        
+        <div>
+          <h3 style="font-size: 1.2rem; font-weight: normal; margin-bottom: 1.5rem;">Good Things Are Brewing.</h3>
+          <div style="display: flex; border: 1px solid var(--color-border); padding: 0.8rem; background: transparent; max-width: 400px;">
+             <input type="email" placeholder="Email Address" style="border: none; background: transparent; outline: none; flex: 1; font-family: inherit; color: inherit;">
+             <button style="border: none; background: transparent; cursor: pointer; font-size: 0.9rem; text-transform: uppercase; color: inherit;">Subscribe</button>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            <h3 style="font-size: 1.2rem; font-weight: normal; margin-bottom: 1.5rem;">Coffee with Character</h3>
+            <div style="display: flex; gap: 1rem; opacity: 0.8;">
+               <a href="#" style="color: inherit;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+               <a href="#" style="color: inherit;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            </div>
+          </div>
+          <div style="margin-top: 2rem;">
+             <a href="#" style="display: inline-flex; align-items: center; gap: 0.5rem; background-color: #5a31f4; color: white; padding: 0.6rem 1.2rem; border-radius: 999px; text-decoration: none; font-family: sans-serif; font-size: 0.9rem; font-weight: bold; transition: opacity 0.2s;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                Follow on shop
+             </a>
+          </div>
+        </div>
+
+      </div>
+      
+      <div style="max-width: 1200px; margin: 4rem auto 0; padding-top: 2rem; border-top: 1px solid var(--color-border); font-size: 0.75rem; opacity: 0.6; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+        <span>&copy; 2026, Ember and Bean Roasting Co Powered by Shopify</span>
+        <span>&middot;</span>
+        <a href="#" style="text-decoration: none; color: inherit;">Refund policy</a>
+        <span>&middot;</span>
+        <a href="#" style="text-decoration: none; color: inherit;">Privacy policy</a>
+        <span>&middot;</span>
+        <a href="#" style="text-decoration: none; color: inherit;">Terms of service</a>
+        <span>&middot;</span>
+        <a href="#" style="text-decoration: none; color: inherit;">Contact information</a>
+        <span>&middot;</span>
+        <a href="#" style="text-decoration: none; color: inherit;">Cancellation policy</a>
       </div>
     </footer>
 
